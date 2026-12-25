@@ -1,0 +1,9 @@
+{
+    "name": "Obeliskial_Essentials",
+    "version_number": "2.0.6",
+    "website_url": "https://github.com/Shazixnar/ATO-Obeliskial_Essentials",
+    "description": "Essential reference classes and methods for Across the Obelisk modding.",
+    "dependencies": [
+        "BepInEx-BepInExPack_AcrossTheObelisk-5.4.23"
+    ]
+}
